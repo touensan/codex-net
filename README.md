@@ -1,10 +1,12 @@
 # Codex Net
 
+**简体中文** | [English](README.en.md)
+
 [![Tests](https://github.com/touensan/codex-net/actions/workflows/test.yml/badge.svg)](https://github.com/touensan/codex-net/actions/workflows/test.yml)
 
 原生 Codex 的 Linux 专用代理启动器。Python 3.8+，运行时只用标准库，支持 CLI 和桌面端 SSH。
 
-**Native Codex, your own proxy, one state directory.** A small Linux launcher with HTTP(S) CONNECT and SOCKS upstreams. No model API translation, no system-wide proxy changes. This is an independent project, not an OpenAI product.
+**原生 Codex、自有代理、统一数据目录。** 支持 HTTP(S) CONNECT 和 SOCKS 上游，不转译模型 API，不修改系统全局代理。这是独立项目，并非 OpenAI 官方产品。
 
 适合已有授权代理/SSH 出口、需要给 Codex 单独配置网络的 Linux 服务器。包括受限网络中的部署，但网络可达不等于账号、地区、组织或服务授权可用。项目不改变这些要求，也不承诺某个国家/地区一定可用。
 
