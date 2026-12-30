@@ -1,5 +1,7 @@
 # Codex Net
 
+**[夸克网盘离线下载](https://pan.quark.cn/s/78e7ee5f27a1)**　包含程序源码与部署 Skill，按需下载后解压。 文件夹内附版本和 SHA-256 校验值。
+
 **简体中文** | [English](README.en.md)
 
 [![Tests](https://github.com/touensan/codex-net/actions/workflows/test.yml/badge.svg)](https://github.com/touensan/codex-net/actions/workflows/test.yml)
