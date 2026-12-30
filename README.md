@@ -209,3 +209,12 @@ Linux 本地测试覆盖代理握手、认证拒绝、TLS 证书验证、透明�
 MIT 许可只覆盖本仓库代码。官方 Codex 由用户自行下载，遵循其自身许可证与服务条款。
 
 协议依据：[SOCKS5 RFC 1928](https://www.rfc-editor.org/rfc/rfc1928)、[SOCKS4](https://www.openssh.org/txt/socks4.protocol)、[SOCKS4a](https://www.openssh.org/txt/socks4a.protocol)。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>

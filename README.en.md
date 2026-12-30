@@ -209,3 +209,12 @@ CLI authentication and desktop SSH have been verified on Linux x86_64 with nativ
 The MIT license covers this repository's code only. Users download official Codex separately, subject to its own license and service terms.
 
 Protocol references: [SOCKS5 RFC 1928](https://www.rfc-editor.org/rfc/rfc1928), [SOCKS4](https://www.openssh.org/txt/socks4.protocol), [SOCKS4a](https://www.openssh.org/txt/socks4a.protocol).
+
+Feedback · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="WeChat QR code">
+
+</details>
