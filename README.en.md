@@ -45,6 +45,14 @@ Percent-encode special characters in usernames and passwords. When SOCKS5 creden
 
 **Shadowsocks, VMess, VLESS, Trojan, Hysteria2, TUIC and similar protocols**: this launcher does not parse their share links or implement their wire protocols. If you already use a client supporting the desired protocol, configure its local HTTP/SOCKS listener as a node. That client manages protocol support, versions, authorization and TLS settings. This avoids adding a proxy engine dependency to this project.
 
+## Linux server
+
+If you already have a Linux host, skip to [Quick start](#quick-start). If you need a server, we highly recommend [RainYun](https://www.rainyun.com/awa_?s=codexnet).
+
+[![RainYun welcome offer, invitation code awa](docs/images/rainyun-offer.png)](https://www.rainyun.com/awa_?s=codexnet)
+
+[Register with RainYun](https://www.rainyun.com/awa_?s=codexnet) using invitation code **`awa`**. We may earn a referral commission. Check the [offer terms](https://www.rainyun.com/docs/platform/reward/agent) and the final price at checkout.
+
 ## Quick start
 
 Run these commands **on the target Linux server, as the same user who will run Codex**. Root is not required. The installer does not change system DNS, routing, proxy settings or existing Codex authentication configuration.

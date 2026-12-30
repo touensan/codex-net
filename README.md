@@ -45,6 +45,16 @@ flowchart LR
 
 **Shadowsocks、VMess、VLESS、Trojan、Hysteria2、TUIC 等**：本程序不解析这些分享链接，也没有实现其线协议。若已有支持相应协议的客户端，将其本地 HTTP/SOCKS 监听地址作为节点即可；具体协议、版本、授权与 TLS 配置由该客户端管理。这样无需给本项目增加一个代理内核依赖。
 
+## 准备一台服务器
+
+已有可用的 Linux 主机可以直接开始部署。
+
+**如果还没买服务器，我们极力推荐[雨云](https://www.rainyun.com/awa_?s=codexnet)。**
+
+[![雨云新人优惠，邀请码 awa](docs/images/rainyun-offer.png)](https://www.rainyun.com/awa_?s=codexnet)
+
+[前往雨云注册](https://www.rainyun.com/awa_?s=codexnet)（推广链接），邀请码 **`awa`**。注册未满 3 个月并绑定微信的用户可按[活动规则](https://www.rainyun.com/docs/platform/reward/agent)领取首月五折券，适用产品和实际折扣以结算页为准。
+
 ## 快速部署
 
 以下命令在**目标 Linux 服务器、实际使用 Codex 的同一个用户**下执行。无需 root，不改系统 DNS、路由、代理或已有 Codex 登录配置。
